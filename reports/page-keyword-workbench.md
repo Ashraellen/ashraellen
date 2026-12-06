@@ -1,6 +1,6 @@
 # Page Keyword Workbench
 
-Generated: 2026-11-19T06:10:05.492Z
+Generated: 2026-12-06T22:15:39.494Z
 Pages: 914
 
 ## Index
@@ -79,7 +79,7 @@ Pages: 914
 | be/research/index.html | be | research | Ashraellen — Даследаванне | ashraellen, research, даследаванне, спосаб, бачыць, мастацка-філасофскае, сэнсу, даўжынёю, жыццё, назіранне, тым, чалавек, губляе, сувязь, рэальнасцю, сэнсам, ўнутранай, свабодай | даследаванне, ashraellen, research, лічбавае, тым, чалавек, або, адкрытыя, адкрыць, бачыць, бесперапыннае, веды, відэа, грамадства, губляе, гэтую, даследавання, даследуецца |
 | be/research/method/index.html | be | research | Ashraellen — Метад назірання | ashraellen, research, method, метад, назірання, фіксацыя, сэнсавых, вузлоў, мастацкая, форма, даследчы, інструмент, праверка, праз, пазнаванне, сэнсавы, вузел, поле | ashraellen, метад, назіранне, назірання, форма, research, мастацкая, няма, праверка, праз, method, але, асобы, вузел, вузлоў, даследавання, даследчы, дзе |
 | be/research/notes/index.html | be | research | Ashraellen — Нататкі | ashraellen, нататкі, палі, даследаванне, сумненні, фрагменты | ashraellen, нататкі, палі, research, дактрынай, матэрыял, станавіцца, сумненні, фрагменты, хоча, які, notes, задумана, здаецца |
-| be/research/position/index.html | be | research | Ashraellen — Пазіцыя | ashraellen, пазіцыя, мастацкае даследаванне, Рэальнасць, прыняцце, Творца, свабода чалавека, рэлігія, адказнасць | ashraellen, пазіцыя, чалавека, research, адказнасць, без, прыняцце, разуменне, рэальнасць, чалавек, position, або, адмова, але, вайны, гістарычныя, дзеянне, іншага |
+| be/research/position/index.html | be | research | Ashraellen — Пазіцыя | ashraellen, пазіцыя, мастацкае даследаванне, Рэальнасць, прыняцце, Творца, свабода чалавека, рэлігія, адказнасць | ashraellen, без, пазіцыя, research, адказнасць, прыняцце, разуменне, рэальнасць, чалавек, чалавека, position, або, адбылося, адмова, але, вайны, гістарычныя, даследаванне |
 | be/research/projects/index.html | be | research | Ashraellen — Праекты даследавання | ashraellen, research, projects, праекты, даследавання, карта, рабочых, палёў, monolith, асноўны, канал, публічнае, поле, сатырычныя, бакавыя, лабараторыі, ўспрымання, instagram | ashraellen, memory, monolith, seven, voiceprint, whisper, research, праекты, instagram, projects, telegram, адкрыць, актуальная, бакавыя, даследавання, даследчых, даследчыя, калі |
 | be/research/sources/index.html | be | research | Ashraellen — Крыніцы і традыцыя | ashraellen, research, sources, крыніцы, традыцыя, фенаменалогія, свядомасці, цела, наратыў, кагнітыўная, навука, мастацкая, практыка, эдмунд, гусерль, досвед, гатовых, тлумачэнняў | ashraellen, крыніцы, традыцыя, цела, research, досвед, свядомасці, свядомасць, фенаменалогія, sources, аповед, бачным, варэла, гатовых, гусерль, даследавання, досведу, жывая |
 | de/books/demotopia/index.html | de | books | Demotopia — Demokratische Utopie — ein Roman von Ashraellen | Ashraellen, Demotopia, Demokratische Utopie, philosophischer Roman, Gesellschaftsroman, Warschau, Demokratie, Diktatur, Daten, Freiheit, Verantwortung | demotopia, ashraellen, ein, und, von, books, das, ist, roman, über, als, atmosphäre, auf, ausgewählter, auszug, buch, daten, demokratie |
@@ -154,7 +154,7 @@ Pages: 914
 | de/research/index.html | de | research | Ashraellen — Forschung | ashraellen, research, forschung, ist, eine, weise, des, sehens, und, lebenslange, künstlerisch-philosophische, untersuchung, sinns, beobachtung, dessen, wie, der, mensch | eine, forschung, wie, ashraellen, des, ist, und, der, research, als, arbeit, beobachtung, den, dessen, die, diese, digitale, ein |
 | de/research/method/index.html | de | research | Ashraellen — Methode der Beobachtung | ashraellen, research, method, methode, der, beobachtung, die, von, aufzeichnung, sinnknoten, künstlerische, form, als, forschungsinstrument, und, überprüfung, durch, wiedererkennen | der, beobachtung, ashraellen, methode, von, als, die, form, künstlerische, nicht, research, sinnknoten, überprüfung, und, aufzeichnung, das, durch, ein |
 | de/research/notes/index.html | de | research | Ashraellen — Notizen | ashraellen, notizen, randbemerkungen, forschung, zweifel, fragmente | notizen, ashraellen, randbemerkungen, und, ashraellens, bewusst, das, doktrin, fragmente, material, research, werden, zweifel, keine, notes, will |
-| de/research/position/index.html | de | research | Ashraellen — Position | ashraellen, Position, künstlerische Forschung, Wirklichkeit, Annahme, Schöpfer, menschliche Freiheit, Religion, Verantwortung | ashraellen, position, den, der, die, und, wirklichkeit, annahme, ist, nicht, ohne, research, verantwortung, von, absage, als, anderen, billigung |
+| de/research/position/index.html | de | research | Ashraellen — Position | ashraellen, Position, künstlerische Forschung, Wirklichkeit, Annahme, Schöpfer, menschliche Freiheit, Religion, Verantwortung | ashraellen, position, der, die, ohne, und, wirklichkeit, annahme, den, eine, ist, nicht, research, verantwortung, von, absage, als, anderen |
 | de/research/projects/index.html | de | research | Ashraellen — Forschungsprojekte | ashraellen, research, projects, forschungsprojekte, eine, karte, der, arbeitsfelder, von, monolith, hauptkanal, öffentliches, feld, satirische, projekte, und, seitenlabore, wahrnehmung | ashraellen, und, der, memory, monolith, research, seven, voiceprint, von, whisper, aktualisierte, als, das, die, durch, ein, eine, forschungs |
 | de/research/sources/index.html | de | research | Ashraellen — Quellen und Tradition | ashraellen, research, sources, quellen, und, tradition, von, phänomenologie, des, bewusstseins, körper, narration, kognitionswissenschaft, künstlerische, praxis, als, methodische, linien | und, als, der, ashraellen, des, körper, quellen, tradition, erfahrung, forschung, research, bewusstsein, bewusstseins, das, die, edmund, eine, eleanor |
 | en/books/demotopia/index.html | en | books | Demotopia — Democratic Utopia — a novel by Ashraellen | Ashraellen, Demotopia, Democratic Utopia, philosophical novel, social science fiction, Warsaw, democracy, dictatorship, data, freedom, responsibility | demotopia, ashraellen, novel, about, books, power, artistic-research, atmosphere, book, can, circuits, core, data, democracy, democratic, did, distributed, excerpt |
@@ -242,7 +242,7 @@ Pages: 914
 | en/research/method/index.html | en | research | Ashraellen — Method of Observation | ashraellen, research, method, observation, recording, knots, meaning, artistic, form, instrument, reader response, field material, recognition | method, observation, ashraellen, research, form, meaning, artistic, field, material, what, appears, does, experience, first-person, forms, has, how, instrument |
 | en/research/notes/index.html | en | research | Ashraellen — Notes | ashraellen, notes, margins, research, doubts, fragments | notes, ashraellen, margins, ashraellen’s, become, deliberately, doctrine, doubts, fragments, material, refuses, research, feels |
 | en/research/platform-dali/index.html | en | research | Ashraellen — Selected Research and Artistic Practice | _missing_ | research, practice, ashraellen, selected, language, public, human, literary, memory, reality, understanding, around, artistic, atp, current, dali, enquiry, evidence |
-| en/research/position/index.html | en | research | Ashraellen — Position | ashraellen, position, artistic research, Reality, acceptance, Creator, human freedom, religion, responsibility | position, reality, ashraellen, point, another, ashraellen’s, inquiry, radio, religions, research, without, acceptance, action, against, approval, artistic, being, description |
+| en/research/position/index.html | en | research | Ashraellen — Position | ashraellen, position, artistic research, Reality, acceptance, Creator, human freedom, religion, responsibility | position, reality, ashraellen, another, ashraellen’s, inner, inquiry, point, radio, religions, research, without, acceptance, action, against, approval, artistic, being |
 | en/research/projects/index.html | en | research | Ashraellen — Research Projects | ashraellen, research, projects, map, working, fields, monolith, main, channel, public, field, satirical, side, laboratories, perception, instagram, telegram, church | research, ashraellen, memory, projects, seven, monolith, voiceprint, whisper, artistic, ashraellen’s, can, does, fields, how, human, instagram, laboratories, language |
 | en/research/sources/index.html | en | research | Ashraellen — Sources and Tradition | ashraellen, research, sources, tradition, phenomenology, consciousness, body, narrative, cognitive, science, artistic, practice, methodological, lines, edmund, husserl, experience, before | research, ashraellen, sources, body, consciousness, narrative, tradition, artistic, cognitive, experience, form, phenomenology, before, directions, does, edmund, eleanor, essay |
 | es/books/demotopia/index.html | es | books | Demotopia — Utopía Democrática — novela de Ashraellen | Ashraellen, Demotopia, Utopía Democrática, novela filosófica, ciencia ficción social, Varsovia, democracia, dictadura, datos, libertad, responsabilidad | demotopia, ashraellen, novela, sobre, books, del, los, poder, una, artístico, atmósfera, circuitos, como, datos, democracia, democrática, destripes, distribuido |
@@ -317,7 +317,7 @@ Pages: 914
 | es/research/index.html | es | research | Ashraellen — Investigación | ashraellen, research, investigación, una, forma, ver, artístico-filosófica, del, sentido, largo, vida, observación, cómo, ser, humano, pierde, contacto, con | investigación, ashraellen, cómo, una, forma, sentido, con, del, research, abierto, artística, artístico-filosófica, como, conocimiento, contacto, continua, digital, entender |
 | es/research/method/index.html | es | research | Ashraellen — Método de observación | ashraellen, research, method, método, observación, registro, nudos, sentido, forma, artística, como, instrumento, investigación, verificación, mediante, reconocimiento, nudo, campo | observación, ashraellen, método, artística, como, forma, hay, investigación, por, que, research, sentido, verificación, aparece, aquí, campo, cómo, con |
 | es/research/notes/index.html | es | research | Ashraellen — Notas | ashraellen, notas, márgenes, investigación, dudas, fragmentos | ashraellen, notas, márgenes, convertirse, doctrina, dudas, fragmentos, material, niega, que, research, así, concebido, deliberadamente, notes |
-| es/research/position/index.html | es | research | Ashraellen — Posición | ashraellen, posición, investigación artística, Realidad, aceptación, Creador, libertad humana, religión, responsabilidad | ashraellen, realidad, posición, comprensión, persona, punto, research, responsabilidad, sin, una, aceptación, aceptar, actuar, aprobar, camino, coacción, como, con |
+| es/research/position/index.html | es | research | Ashraellen — Posición | ashraellen, posición, investigación artística, Realidad, aceptación, Creador, libertad humana, religión, responsabilidad | ashraellen, realidad, posición, punto, sin, comprensión, persona, research, responsabilidad, una, aceptación, aceptar, actuar, aprobar, camino, coacción, como, con |
 | es/research/projects/index.html | es | research | Ashraellen — Proyectos de investigación | ashraellen, research, projects, proyectos, investigación, mapa, campos, trabajo, monolith, canal, principal, campo, público, satíricos, laboratorios, laterales, percepción, instagram | ashraellen, investigación, los, memory, monolith, proyectos, research, seven, voiceprint, whisper, abrir, actualizada, artísticos, campos, como, cómo, con, del |
 | es/research/sources/index.html | es | research | Ashraellen — Fuentes y tradición | ashraellen, research, sources, fuentes, tradición, fenomenología, conciencia, cuerpo, relato, ciencia, cognitiva, práctica, artística, edmund, husserl, experiencia, antes, las | como, ashraellen, conciencia, cuerpo, fuentes, relato, tradición, artística, experiencia, fenomenología, forma, research, antes, ciencia, cognitiva, comprensión, con, direcciones |
 | fi/books/demotopia/index.html | fi | books | Demotopia — Demokraattinen utopia — Ashraellenin romaani | Ashraellen, Demotopia, Demokraattinen utopia, filosofinen romaani, yhteiskunnallinen tieteiskirjallisuus, Varsova, demokratia, diktatuuri, data, vapaus, vastuu | demotopia, ashraellenin, books, romaani, ashraellen, datasta, demokraattinen, demokratiasta, että, filosofinen, hajautetusta, hän, hänen, ihmisen, ilman, ilmapiiri, järjestelmä, julkaisupolkua |
@@ -476,7 +476,7 @@ Pages: 914
 | fr/research/index.html | fr | research | Ashraellen — Recherche | ashraellen, research, recherche, est, une, manière, voir, artistique, philosophique, sens, l’échelle, d’une, vie, observation, façon, dont, l’être, humain | recherche, ashraellen, sens, une, artistique, comment, dont, est, qui, research, avec, cela, comme, comprendre, contact, continue, d’une, dans |
 | fr/research/method/index.html | fr | research | Ashraellen — Méthode d’observation | ashraellen, research, method, méthode, d’observation, d’ashraellen, enregistrement, des, nœuds, sens, forme, artistique, comme, instrument, recherche, vérification, par, reconnaissance | méthode, d’observation, artistique, ashraellen, comme, forme, les, par, pas, recherche, research, sens, vérification, apparaît, champ, comment, d’ashraellen, dans |
 | fr/research/notes/index.html | fr | research | Ashraellen — Notes | ashraellen, notes, marges, recherche, doutes, fragments | notes, ashraellen, marges, devenir, doctrine, doutes, fragments, matière, qui, refuse, research, c’est, cela, d’ashraellen, délibérément |
-| fr/research/position/index.html | fr | research | Ashraellen — Position | ashraellen, position, recherche artistique, Réalité, acceptation, Créateur, liberté humaine, religion, responsabilité | position, réalité, ashraellen, pas, compréhension, d’ashraellen, point, research, responsabilité, sans, une, accepter, agir, approuver, autre, chemin, comme, contrainte |
+| fr/research/position/index.html | fr | research | Ashraellen — Position | ashraellen, position, recherche artistique, Réalité, acceptation, Créateur, liberté humaine, religion, responsabilité | position, ashraellen, point, réalité, sans, une, compréhension, d’ashraellen, pas, research, responsabilité, accepter, agir, approuver, autre, chemin, comme, contrainte |
 | fr/research/projects/index.html | fr | research | Ashraellen — Projets de recherche | ashraellen, research, projects, projets, recherche, carte, des, champs, travail, d’ashraellen, monolith, chaîne, principale, champ, public, satiriques, laboratoires, latéraux | ashraellen, recherche, des, memory, monolith, projets, research, seven, voiceprint, whisper, actualisée, artistiques, carte, champs, comme, comment, d’ashraellen, instagram |
 | fr/research/sources/index.html | fr | research | Ashraellen — Sources et tradition | ashraellen, research, sources, tradition, d’ashraellen, phénoménologie, conscience, corps, récit, sciences, cognitives, pratique, artistique, edmund, husserl, l’expérience, avant, les | comme, sources, ashraellen, conscience, corps, récit, tradition, forme, l’expérience, phénoménologie, research, artistique, avant, avec, cognitives, compréhension, d’ashraellen, dans |
 | google2b44b1dd60a5fdd9.html | root | google2b44b1dd60a5fdd9.html |  | _missing_ | google2b44b1dd60a5fdd9.html, ashraellen, google-site-verification, google2b44b1dd60a5fdd9 |
@@ -587,7 +587,7 @@ Pages: 914
 | pl/research/index.html | pl | research | Ashraellen — Badanie | ashraellen, research, badanie, sposób, widzenia, trwające, całe, życie, artystyczno-filozoficzne, sensu, obserwacja, tego, jak, człowiek, traci, kontakt, rzeczywistością, sensem | ashraellen, badanie, badania, człowiek, research, się, artystyczne, artystyczno-filozoficzne, badane, całe, ciągłość, cyfrowe, forma, fragmentaryczna, gdzie, jako, kontakt, lecz |
 | pl/research/method/index.html | pl | research | Ashraellen — Metoda obserwacji | ashraellen, research, method, metoda, obserwacji, zapisywanie, węzłów, znaczeń, forma, artystyczna, jako, narzędzie, badawcze, reakcja czytelnika, materiał terenowy, rozpoznanie | ashraellen, jako, forma, metoda, obserwacji, artystyczna, nie, obserwacja, research, się, ale, badania, badawcze, czego, człowiek, czytelnika, dlaczego, formy |
 | pl/research/notes/index.html | pl | research | Ashraellen — Notatki | ashraellen, notatki, marginesy, badania, wątpliwości, fragmenty | ashraellen, notatki, marginesy, chce, doktryną, fragmenty, który, materiał, nie, research, się, stać, wątpliwości, notes |
-| pl/research/position/index.html | pl | research | Ashraellen — Stanowisko | ashraellen, stanowisko, badania artystyczne, Rzeczywistość, akceptacja, Stwórca, wolność człowieka, religia, odpowiedzialność | ashraellen, bez, nie, stanowisko, badanie, człowiek, punkt, religie, research, rzeczywistością, akceptacja, aprobaty, artystyczne, człowieka, doświadczenia, droga, drugiego, działanie |
+| pl/research/position/index.html | pl | research | Ashraellen — Stanowisko | ashraellen, stanowisko, badania artystyczne, Rzeczywistość, akceptacja, Stwórca, wolność człowieka, religia, odpowiedzialność | ashraellen, bez, nie, stanowisko, badanie, człowiek, jako, religie, research, rzeczywistością, akceptacja, aprobaty, artystyczne, człowieka, doświadczenia, droga, drugiego, działanie |
 | pl/research/projects/index.html | pl | research | Ashraellen — Projekty badawcze | ashraellen, research, projects, projekty, badawcze, mapa, pól, pracy, monolit, główny, kanał, pole, publiczne, satyryczne, boczne, laboratoria, percepcji, instagram | ashraellen, seven, voiceprint, whisper, badawcze, memory, monolit, projekty, research, aktualna, artystycznych, badawczych, człowiek, czy, instagram, jako, laboratoria, mapa |
 | pl/research/sources/index.html | pl | research | Ashraellen — Źródła i tradycja | ashraellen, research, sources, źródła, tradycja, fenomenologia, świadomości, ciało, narracja, nauki, kognitywne, praktyka, artystyczna, jako, linie, metodologiczne, badania, edmund | jako, ashraellen, badania, ciało, tradycja, źródła, artystyczna, doświadczenie, fenomenologia, research, świadomości, edmund, eleanor, esej, evan, forma, formy, francisco |
 | privacy.html | root | privacy.html | Privacy Policy — Ashraellen | Ashraellen, privacy policy, website privacy, analytics, language redirection, contact data | privacy, ashraellen, analytics, ashraellen.com, basic, contact, data, handles, how, including, information, policy, language, privacy.html, redirection, user |
@@ -663,7 +663,7 @@ Pages: 914
 | pt/research/index.html | pt | research | Ashraellen — Investigação | ashraellen, research, investigação, modo, ver, uma, artístico-filosófica, sentido, longo, vida, observação, como, ser, humano, perde, contacto, com, realidade | investigação, ashraellen, como, sentido, uma, observação, que, research, aberto, abrir, artística, artístico-filosófica, com, conhecimento, contacto, contínua, digital, entender |
 | pt/research/method/index.html | pt | research | Ashraellen — Método de Observação | ashraellen, research, method, método, observação, registo, nós, sentido, forma, artística, como, instrumento, investigação, verificação, pelo, reconhecimento, campo, aparece | observação, ashraellen, como, método, forma, artística, investigação, não, pessoa, que, research, sentido, verificação, aqui, campo, experiência, formas, instrumento |
 | pt/research/notes/index.html | pt | research | Ashraellen — Notas | ashraellen, notas, margens, investigação, dúvidas, fragmentos | ashraellen, notas, margens, doutrina, dúvidas, fragmentos, material, que, recusa, research, tornar, assim, concebido, deliberadamente, notes |
-| pt/research/position/index.html | pt | research | Ashraellen — Posição | ashraellen, posição, investigação artística, Realidade, aceitação, Criador, liberdade humana, religião, responsabilidade | ashraellen, ponto, posição, realidade, sem, compreensão, não, research, responsabilidade, uma, aceitação, aceitar, agir, aprovar, caminho, coerção, com, como |
+| pt/research/position/index.html | pt | research | Ashraellen — Posição | ashraellen, posição, investigação artística, Realidade, aceitação, Criador, liberdade humana, religião, responsabilidade | ashraellen, ponto, posição, realidade, sem, compreensão, não, pessoa, research, responsabilidade, uma, aceitação, aceitar, agir, aprovar, caminho, coerção, com |
 | pt/research/projects/index.html | pt | research | Ashraellen — Projetos de investigação | ashraellen, research, projects, projetos, investigação, mapa, dos, campos, trabalho, monolith, canal, principal, campo, público, satíricos, laboratórios, laterais, percepção | ashraellen, investigação, memory, monolith, projetos, research, seven, voiceprint, whisper, abrir, artísticos, atualizado, campos, com, como, dos, instagram, laboratórios |
 | pt/research/sources/index.html | pt | research | Ashraellen — Fontes e tradição | ashraellen, research, sources, fontes, tradição, fenomenologia, consciência, corpo, narrativa, ciência, cognitiva, prática, artística, edmund, husserl, experiência, antes, das | como, ashraellen, consciência, corpo, fontes, narrativa, tradição, artística, experiência, fenomenologia, research, antes, ciência, cognitiva, com, compreensão, das, direções |
 | research/method/index.html | root | research | Redirecting — Ashraellen | _missing_ | ashraellen, research, redirecting, method |
@@ -918,7 +918,7 @@ Pages: 914
 | uk/research/index.html | uk | research | Ashraellen — Дослідження | ashraellen, research, дослідження, спосіб, бачити, художньо-філософське, сенсу, завдовжки, життя, спостереження, тим, людина, втрачає, контакт, реальністю, сенсом, внутрішньою, свободою | дослідження, ashraellen, research, людина, сенсу, спостереження, цифрове, або, архів, бачити, безперервне, відео, відкрите, відкрити, внутрішньою, втрачає, досліджує, досліджується |
 | uk/research/method/index.html | uk | research | Ashraellen — Метод спостереження | ashraellen, research, method, метод, спостереження, фіксація, вузлів, сенсу, художня, форма, дослідницький, інструмент, реакція читача, польовий матеріал, упізнавання | спостереження, ashraellen, метод, форма, research, немає, сенсу, художня, method, але, він, всередині, вузлів, вузол, досвіду, дослідження, дослідницький, з’являється |
 | uk/research/notes/index.html | uk | research | Ashraellen — Нотатки | ashraellen, нотатки, поля, дослідження, сумніви, фрагменти | ashraellen, нотатки, поля, research, доктриною, матеріал, ставати, сумніви, фрагменти, хоче, notes, задумано, здається, незавершеним, який |
-| uk/research/position/index.html | uk | research | Ashraellen — Позиція | ashraellen, позиція, художнє дослідження, Реальність, прийняття, Творець, свобода людини, релігія, відповідальність | ashraellen, позиція, research, без, від, дослідження, реальністю, релігії, position, або, але, відмова, відповідальність, війни, він, внутрішнього, вона, дія |
+| uk/research/position/index.html | uk | research | Ashraellen — Позиція | ashraellen, позиція, художнє дослідження, Реальність, прийняття, Творець, свобода людини, релігія, відповідальність | ashraellen, позиція, research, без, від, дослідження, людина, реальністю, релігії, position, або, але, відмова, відповідальність, війни, він, внутрішнього, вона |
 | uk/research/projects/index.html | uk | research | Ashraellen — Дослідницькі проєкти | ashraellen, research, projects, дослідницькі, проєкти, карта, робочих, полів, monolith, основний, канал, публічне, поле, сатиричні, бічні, лабораторії, сприйняття, instagram | ashraellen, memory, monolith, seven, voiceprint, whisper, research, бічні, дослідницькі, проєкти, instagram, projects, telegram, актуальна, відкрити, дослідницьких, карта, лабораторії |
 | uk/research/sources/index.html | uk | research | Ashraellen — Джерела і традиція | ashraellen, research, sources, джерела, традиція, феноменологія, свідомості, тіло, наратив, когнітивна, наука, художня, практика, методологічні, лінії | ashraellen, джерела, дослідження, тіло, традиція, research, саморозуміння, свідомість, свідомості, сприйняття, феноменологія, художня, sources, варела, взаємодія, готових, гуссерль, досвід |
 
@@ -2156,10 +2156,10 @@ Excerpt:
 - description: Пазіцыя Ashraellen: публічная фармулёўка пра Рэальнасць, прыняцце, свабоду чалавека, рэлігію, Творцу, разуменне без прымусу і адказнасць.
 - canonical: https://www.ashraellen.com/be/research/position/
 - H1: Пазіцыя Ashraellen
-- H2: Рэальнасць: прыняцце не роўнае ўхваленню | Дзеянне без вайны з Рэальнасцю | Шлях іншага чалавека | Рэлігіі і гістарычныя сістэмы | Адмова ад месіянізму | Чалавек як радыёкропка | Адказнасць | Не канчатковая сістэма
+- H2: Рэальнасць: прыняцце не роўнае ўхваленню | Дзеянне без вайны з Рэальнасцю | Шлях іншага чалавека | Рэлігіі і гістарычныя сістэмы | Адмова ад месіянізму | Чалавек як радыёкропка | Адказнасць | Даследаванне без канчатковай кропкі
 - H3: _missing_
-- suggested keyword seed: ashraellen, пазіцыя, чалавека, research, адказнасць, без, прыняцце, разуменне, рэальнасць, чалавек, position, або, адмова, але, вайны, гістарычныя, дзеянне, іншага
-- candidates: ashraellen, яго, або, праз, тое, але, можа, таго, разуменне, сябе, чалавек, чалавека, паміж, адбылося, адказвае, без, з’яўляецца, пазіцыя, праходзіць, прыняцце, радыёкропка, разумення, таму, хто
+- suggested keyword seed: ashraellen, без, пазіцыя, research, адказнасць, прыняцце, разуменне, рэальнасць, чалавек, чалавека, position, або, адбылося, адмова, але, вайны, гістарычныя, даследаванне
+- candidates: ashraellen, яго, або, тое, праз, але, можа, разуменне, таго, чалавек, адбылося, паміж, сябе, таму, чалавека, без, пазіцыя, разумення, азначае, з’яўляецца, праходзіць, прыняцце, творцы, хто
 
 Excerpt:
 
@@ -3431,10 +3431,10 @@ Excerpt:
 - description: Die Position von Ashraellen: eine öffentliche Formulierung über Wirklichkeit, Annahme, menschliche Freiheit, Religion, den Schöpfer, Verstehen ohne Zwang und Verantwortung.
 - canonical: https://www.ashraellen.com/de/research/position/
 - H1: Position von Ashraellen
-- H2: Wirklichkeit: Annahme ist nicht Billigung | Handeln ohne Krieg gegen die Wirklichkeit | Der Weg eines anderen Menschen | Religionen und historische Systeme | Absage an den Messianismus | Der Mensch als Radiopunkt | Verantwortung | Kein endgültiges System
+- H2: Wirklichkeit: Annahme ist nicht Billigung | Handeln ohne Krieg gegen die Wirklichkeit | Der Weg eines anderen Menschen | Religionen und historische Systeme | Absage an den Messianismus | Der Mensch als Radiopunkt | Verantwortung | Forschung ohne endgültigen Schlusspunkt
 - H3: _missing_
-- suggested keyword seed: ashraellen, position, den, der, die, und, wirklichkeit, annahme, ist, nicht, ohne, research, verantwortung, von, absage, als, anderen, billigung
-- candidates: und, nicht, die, der, das, des, ist, ein, ashraellen, für, kann, den, eine, oder, von, sich, durch, als, wirklichkeit, dem, eigenen, anderen, sie, verständnis
+- suggested keyword seed: ashraellen, position, der, die, ohne, und, wirklichkeit, annahme, den, eine, ist, nicht, research, verantwortung, von, absage, als, anderen
+- candidates: nicht, und, die, der, das, des, ist, ein, ashraellen, kann, eine, sich, von, den, für, oder, als, verständnis, dem, durch, wirklichkeit, anderen, eigenen, sein
 
 Excerpt:
 
@@ -4929,8 +4929,8 @@ Excerpt:
 - H1: Ashraellen’s Position
 - H2: Reality: acceptance is not approval | Action without war against Reality | Another person’s path | Religions and historical systems | A refusal of messianism | The human being as a radio point | Responsibility | Inquiry without a final point
 - H3: _missing_
-- suggested keyword seed: position, reality, ashraellen, point, another, ashraellen’s, inquiry, radio, religions, research, without, acceptance, action, against, approval, artistic, being, description
-- candidates: does, what, ashraellen, understanding, own, his, person, point, radio, through, reality, another, inner, their, position, can, may, has, its, they, acceptance, between, experience, one
+- suggested keyword seed: position, reality, ashraellen, another, ashraellen’s, inner, inquiry, point, radio, religions, research, without, acceptance, action, against, approval, artistic, being
+- candidates: does, what, ashraellen, understanding, his, own, person, through, another, radio, reality, inner, point, position, their, can, may, one, they, has, without, acceptance, between, experience
 
 Excerpt:
 
@@ -6202,10 +6202,10 @@ Excerpt:
 - description: La posición de Ashraellen: una formulación pública sobre la Realidad, la aceptación, la libertad humana, la religión, el Creador, la comprensión sin coacción y la responsabilidad.
 - canonical: https://www.ashraellen.com/es/research/position/
 - H1: Posición de Ashraellen
-- H2: Realidad: aceptar no es aprobar | Actuar sin hacer la guerra a la Realidad | El camino de otra persona | Religiones y sistemas históricos | Renuncia al mesianismo | El ser humano como punto de radio | Responsabilidad | No es un sistema definitivo
+- H2: Realidad: aceptar no es aprobar | Actuar sin hacer la guerra a la Realidad | El camino de otra persona | Religiones y sistemas históricos | Renuncia al mesianismo | El ser humano como punto de radio | Responsabilidad | Investigación sin punto final
 - H3: _missing_
-- suggested keyword seed: ashraellen, realidad, posición, comprensión, persona, punto, research, responsabilidad, sin, una, aceptación, aceptar, actuar, aprobar, camino, coacción, como, con
-- candidates: que, una, por, ashraellen, del, persona, puede, con, comprensión, punto, realidad, propia, radio, interior, las, pero, sin, como, creador, entre, para, posición, otra, quien
+- suggested keyword seed: ashraellen, realidad, posición, punto, sin, comprensión, persona, research, responsabilidad, una, aceptación, aceptar, actuar, aprobar, camino, coacción, como, con
+- candidates: que, una, por, ashraellen, del, puede, comprensión, con, persona, las, punto, realidad, propia, sin, interior, pero, radio, creador, para, como, entre, otra, posición, quien
 
 Excerpt:
 
@@ -7565,7 +7565,7 @@ Excerpt:
 - H2: Todellisuus: hyväksyminen ei ole hyväksyntää | Toiminta ilman sotaa Todellisuutta vastaan | Toisen ihmisen tie | Uskonnot ja historialliset järjestelmät | Kieltäytyminen messianismista | Ihminen radiopisteenä | Vastuu | Tutkimus ilman lopullista päätepistettä
 - H3: _missing_
 - suggested keyword seed: ashraellen, ihmisen, lähtökohta, ashraellenin, ilman, ole, research, toisen, että, hän, hänen, historialliset, hyväksyminen, hyväksymisestä, hyväksyntää, ihminen, järjestelmät, julkinen
-- candidates: tai, hän, ashraellen, voi, hänen, sen, ole, että, toisen, ihmisen, sitä, läpi, mutta, ihminen, luojan, siitä, sisäistä, eikä, ilman, koko, mitä, oman, tämä, todellisuuden
+- candidates: tai, ashraellen, hän, voi, hänen, sen, ole, että, toisen, ihmisen, luojan, sitä, ihminen, läpi, mutta, mitä, sisäistä, tämä, eikä, ilman, koko, siitä, todellisuuden, hyväksyminen
 
 Excerpt:
 
@@ -8905,10 +8905,10 @@ Excerpt:
 - description: La position d’Ashraellen : une formulation publique sur la Réalité, l’acceptation, la liberté humaine, la religion, le Créateur, la compréhension sans contrainte et la responsabilité.
 - canonical: https://www.ashraellen.com/fr/research/position/
 - H1: Position d’Ashraellen
-- H2: Réalité : accepter n’est pas approuver | Agir sans faire la guerre à la Réalité | Le chemin d’un autre | Religions et systèmes historiques | Refus du messianisme | L’être humain comme point radio | Responsabilité | Pas un système définitif
+- H2: Réalité : accepter n’est pas approuver | Agir sans faire la guerre à la Réalité | Le chemin d’un autre | Religions et systèmes historiques | Refus du messianisme | L’être humain comme point radio | Responsabilité | Une recherche sans point final
 - H3: _missing_
-- suggested keyword seed: position, réalité, ashraellen, pas, compréhension, d’ashraellen, point, research, responsabilité, sans, une, accepter, agir, approuver, autre, chemin, comme, contrainte
-- candidates: pas, une, qui, ashraellen, des, peut, propre, est, point, réalité, compréhension, elle, les, n’est, radio, son, comme, dans, mais, intérieure, par, que, d’une, entre
+- suggested keyword seed: position, ashraellen, point, réalité, sans, une, compréhension, d’ashraellen, pas, research, responsabilité, accepter, agir, approuver, autre, chemin, comme, contrainte
+- candidates: pas, une, qui, ashraellen, des, peut, compréhension, les, elle, point, pour, mais, n’est, propre, réalité, son, est, que, sans, comme, d’une, dans, par, radio
 
 Excerpt:
 
@@ -10794,8 +10794,8 @@ Excerpt:
 - H1: Stanowisko Ashraellen
 - H2: Rzeczywistość: akceptacja nie oznacza aprobaty | Działanie bez wojny z Rzeczywistością | Droga drugiego człowieka | Religie i systemy historyczne | Odmowa mesjanizmu | Człowiek jako punkt radiowy | Odpowiedzialność | Badanie bez ostatecznego punktu
 - H3: _missing_
-- suggested keyword seed: ashraellen, bez, nie, stanowisko, badanie, człowiek, punkt, religie, research, rzeczywistością, akceptacja, aprobaty, artystyczne, człowieka, doświadczenia, droga, drugiego, działanie
-- candidates: nie, się, ashraellen, może, jego, przez, rozumienia, tego, człowiek, lub, punkt, bez, jako, między, własnego, człowieka, siebie, ani, którego, lecz, odpowiada, oznacza, radiowy, rozumienie
+- suggested keyword seed: ashraellen, bez, nie, stanowisko, badanie, człowiek, jako, religie, research, rzeczywistością, akceptacja, aprobaty, artystyczne, człowieka, doświadczenia, droga, drugiego, działanie
+- candidates: nie, się, ashraellen, może, jego, przez, człowiek, tego, lub, rozumienia, bez, jako, między, punkt, stwórcy, być, człowieka, oznacza, rozumienie, siebie, stanowisko, własnego, wydarzyło, ani
 
 Excerpt:
 
@@ -12086,8 +12086,8 @@ Excerpt:
 - H1: Posição de Ashraellen
 - H2: Realidade: aceitar não é aprovar | Agir sem fazer guerra à Realidade | O caminho de outra pessoa | Religiões e sistemas históricos | Recusa do messianismo | O ser humano como ponto de rádio | Responsabilidade | Investigação sem ponto final
 - H3: _missing_
-- suggested keyword seed: ashraellen, ponto, posição, realidade, sem, compreensão, não, research, responsabilidade, uma, aceitação, aceitar, agir, aprovar, caminho, coerção, com, como
-- candidates: não, que, uma, sua, ashraellen, por, compreensão, mas, ponto, com, pela, pode, própria, pessoa, rádio, realidade, ser, interior, para, como, entre, criador, posição, sem
+- suggested keyword seed: ashraellen, ponto, posição, realidade, sem, compreensão, não, pessoa, research, responsabilidade, uma, aceitação, aceitar, agir, aprovar, caminho, coerção, com
+- candidates: não, que, uma, sua, ashraellen, por, compreensão, mas, pode, pessoa, ponto, com, pela, própria, realidade, para, rádio, criador, interior, ser, como, entre, posição, sem
 
 Excerpt:
 
@@ -14059,7 +14059,7 @@ Excerpt:
 - H2: Реальность: принятие не равно одобрению | Действие без войны с Реальностью | Путь другого человека | Религии и исторические системы | Отказ от мессианства | Человек как радиоточка | Ответственность | Исследование без окончательной точки
 - H3: _missing_
 - suggested keyword seed: ashraellen, позиция, research, без, исследование, реальность, религии, человек, position, внутреннего, войны, действие, другого, его, или, исторические, между, мессианства
-- candidates: ashraellen, его, или, через, может, понимание, между, себя, человек, оно, понимания, творца, человека, является, без, невозможно, отвечает, позиция, радиоточка, принятие, реальности, реальность, требует, быть
+- candidates: ashraellen, его, или, через, может, понимание, творца, человек, между, себя, оно, позиция, понимания, человека, является, без, невозможно, быть, принятие, радиоточка, реальности, реальность, требует, возможность
 
 Excerpt:
 
@@ -16421,8 +16421,8 @@ Excerpt:
 - H1: Позиція Ashraellen
 - H2: Реальність: прийняття не дорівнює схваленню | Дія без війни з Реальністю | Шлях іншої людини | Релігії та історичні системи | Відмова від месіанства | Людина як радіоточка | Відповідальність | Дослідження без остаточної точки
 - H3: _missing_
-- suggested keyword seed: ashraellen, позиція, research, без, від, дослідження, реальністю, релігії, position, або, але, відмова, відповідальність, війни, він, внутрішнього, вона, дія
-- candidates: ashraellen, розуміння, або, його, через, але, може, він, тому, того, від, вона, людина, між, себе, означає, без, відбулося, відповідає, позиція, прийняття, радіоточка, саме, творця
+- suggested keyword seed: ashraellen, позиція, research, без, від, дослідження, людина, реальністю, релігії, position, або, але, відмова, відповідальність, війни, він, внутрішнього, вона
+- candidates: ashraellen, розуміння, або, його, через, але, може, він, тому, від, вона, людина, відбулося, між, означає, себе, творця, того, позиція, саме, без, дослідження, прийняття, неможливо
 
 Excerpt:
 

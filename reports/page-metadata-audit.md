@@ -1,6 +1,6 @@
 # Page Metadata Audit
 
-Generated: 2026-11-19T06:10:04.650Z
+Generated: 2026-12-06T22:15:38.635Z
 
 Pages checked: 913
 Pages with issues: 432
