@@ -1,10 +1,10 @@
 # Page Metadata Audit
 
-Generated: 2026-12-06T22:15:38.635Z
+Generated: 2026-12-06T22:47:08.297Z
 
-Pages checked: 913
-Pages with issues: 432
-Total issues: 1878
+Pages checked: 912
+Pages with issues: 431
+Total issues: 1870
 Pages with review notes: 708
 Total review notes: 2476
 
@@ -12,18 +12,18 @@ Total review notes: 2476
 
 | Item | Count |
 |---|---:|
-| MISSING_KEYWORDS | 311 |
-| MISSING_TWITTER_IMAGE | 196 |
-| MISSING_TWITTER_CARD | 182 |
-| MISSING_JSON_LD | 177 |
-| MISSING_OG_DESCRIPTION | 177 |
-| MISSING_OG_IMAGE | 176 |
-| MISSING_OG_TITLE | 175 |
+| MISSING_KEYWORDS | 310 |
+| MISSING_TWITTER_IMAGE | 195 |
+| MISSING_TWITTER_CARD | 181 |
+| MISSING_JSON_LD | 176 |
+| MISSING_OG_DESCRIPTION | 176 |
+| MISSING_OG_IMAGE | 175 |
+| MISSING_OG_TITLE | 174 |
 | MISSING_DESCRIPTION | 123 |
 | DUPLICATE_CANONICAL | 70 |
 | DUPLICATE_TITLE | 63 |
 | DUPLICATE_OG_TITLE | 61 |
-| MISSING_CANONICAL | 47 |
+| MISSING_CANONICAL | 46 |
 | OG_IMAGE_NOT_LOCAL_BACKGROUND_COVER_OR_OG | 31 |
 | TWITTER_IMAGE_NOT_LOCAL_BACKGROUND_COVER_OR_OG | 31 |
 | DUPLICATE_KEYWORDS | 27 |
@@ -1981,23 +1981,6 @@ Total review notes: 2476
 
 - OG_IMAGE_NOT_LOCAL_BACKGROUND_COVER_OR_OG: https://www.ashraellen.com/assets/thoughts/0007-empty-chair.jpg
 - TWITTER_IMAGE_NOT_LOCAL_BACKGROUND_COVER_OR_OG: https://www.ashraellen.com/assets/thoughts/0007-empty-chair.jpg
-
-### focus-group/books/Error404/index.html
-
-- title: Ошибка 404: Бог не найден — читательская панель
-- description length: 94
-- canonical: _missing_
-- og:image: _missing_
-- twitter:image: _missing_
-
-- MISSING_KEYWORDS
-- MISSING_CANONICAL
-- MISSING_JSON_LD
-- MISSING_OG_TITLE
-- MISSING_OG_DESCRIPTION
-- MISSING_OG_IMAGE
-- MISSING_TWITTER_CARD
-- MISSING_TWITTER_IMAGE
 
 ### focus-group/style-lab/dark/index.html
 
